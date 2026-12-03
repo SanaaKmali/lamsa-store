@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>TO-ORDER | LAMSA</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <header>
+    <a href="home.html" class="logo"><img src="images/logo.jpg" alt="logo" class="logo-img">LAMSA</a>
+    <nav>
+      <ul>
+        <li><a href="home.html">HOME</a></li>
+        <!-- <li><a href="order.html" aria-current="page">TO-ORDER</a></li> -->
+        <li><a href="signup.html">SIGN-UP</a></li>
+        <li><a href="login.html">LOGIN</a></li>
+        <li><a href="about.html">ABOUT-US</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h1> Welcome To Our Creative Corner. Let's Start Designing!</h1>
+    <p> We're excited to craft your custom piece...</p>
+    <p>Start by choosing your accessory,beads,and thread,then enter your size below.</p>
+    <form action="thanks.html" method="get">
+      <fieldset>
+        <legend> 1.Choose The Item</legend>
+        <label><input type="radio" name="item" value="bracelet" required>Bracelet</label>
+        <label><input type="radio" name="item" value="earrings" required>Earrings</label>
+        <label><input type="radio" name="item" value="necklace" required>Necklace</label>
+        <label><input type="radio" name="item" value="ring" required>Ring</label>
+        <label><input type="radio" name="item" value="anklet" required>Anklet</label>
+      </fieldset>
+      <fieldset>
+        <legand>2.Choose The Beads (Mix & Match Allowed)</legand>
+        <div class="options">
+          <label class="bead">
+            <img src="images/b1.jpg" alt="Pastel Pony Beads">
+            <input type="checkbox" name="bead" value="pastel">Pastel Pony Beads
+          </label>
+          <label class="bead">    
+            <img src="images/b2.jpg" alt="Acrylic Heart Charms">
+            <input type="checkbox" name="bead" value="heart">Acrylic Heart Charms
+          </label>
+          <label class="bead">
+            <img src="images/b3.jpg" alt="Faux Pearl Beads">
+            <input type="checkbox" name="bead" value="pearl">Faux Pearl Beads
+          </label>
+          <label class="bead">
+            <img src="images/b4.jpg" alt="Cute Enamel Charms">
+            <input type="checkbox" name="bead" value="enamel">Cute Enamel Charms
+          </label>
+          <label class="bead">
+            <img src="images/b5.jpg" alt="Rhinestone Spacer Beads">
+            <input type="checkbox" name="bead" value="spacer">Rhinestone Spacer Beads
+          </label>
+          <label class="bead">
+            <img src="images/b6.jpg" alt="Colorful Letter Beads">
+            <input type="checkbox" name="bead" value="letter">Colorful Letter Beads
+          </label>
+          <label class="bead">
+            <img src="images/b7.jpg" alt="Starfish Enamel Charms">
+            <input type="checkbox" name="bead" value="starfish">Starfish Enamel Charms
+          </label>
+          <label class="bead">
+            <img src="images/b8.jpg" alt="Polymer Clay Fruits">
+            <input type="checkbox" name="bead" value="fruits">Polymer Clay Fruits
+          </label>
+          <label class="bead">
+            <img src="images/b9.jpg" alt="Glass Seed Beads">
+            <input type="checkbox" name="bead" value="seed">Glass Seed Beads
+          </label>
+          <label class="bead">
+            <img src="images/b10.jpg" alt="Acrylic Butterfly Charms">
+            <input type="checkbox" name="bead" value="butterfly">Acrylic Butterfly Charms
+          </label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legand>3.Choose Your Thread</legand>
+        <div class="options">
+          <label class="thread">
+            <img src="images/t1.jpg" alt="Metalic enbroidery thread">
+            <input type="radio" name="thread" value="matallic" required>Metallic enbroidery thread
+          </label>
+          <label class="thread">
+            <img src="images/t2.jpg" alt="Metal link chain">
+            <input type="radio" name="thread" value="metal" required>Metal link chain
+          </label>
+          <label class="thread">
+            <img src="images/t3.jpg" alt="Elastic crystal cord">
+            <input type="radio" name="thread" value="crystal" required>Elastic crystal cord
+          </label>
+          <label class="thread">
+            <img src="images/t4.jpg" alt="Jute twine">
+            <input type="radio" name="thread" value="jute" required>Jute twine
+          </label>
+          <label class="thread">
+            <img src="images/t5.jpg" alt="Colored macrame cord">
+            <input type="radio" name="thread" value="macrame" required>Colored macrame cord
+          </label>
+          <label class="thread">
+            <img src="images/t6.jpg" alt="silver wire spool">
+            <input type="radio" name="thread" value="silver" required>Silver wire spool
+          </label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend> 4.Type Your Color/s</legend>
+        <input type="text" name="color" placeholder="pink,pink+blue,multicolor" maxlength="30" required>
+      </fieldset>
+      <fieldset id="size-input">
+        <legend>5.Enter Your Size</legend>
+        <p>Tip:Wrap a string around your wrist(or neck or finger or ankle..),measure it with a ruler,then add 1.5 cm for
+          comfort.</p>
+          <p>Not Sure? <a href="#size-guide">See The Size Guide Below</a></p>
+        <label for="size">Size in centimeters</label>
+        <input type="number" id="size" name="size" min="5" max="60" step="0.5" required>
+      </fieldset>
+      <fieldset>
+        <legend>6.Packaging</legend>
+        <label><input type="radio" name="packaging" value="Standard" required>Standard</label>
+        <label><input type="radio" name="packaging" value="gift" required>Gift</label>
+      </fieldset>
+      <fieldset>
+        <legend>7.Reciving Method</legend>
+        <label><input type="radio" name="recive" value="delivery" required>Delivery</label>
+        <label><input type="radio" name="recive" value="pickup" required>Pick up from the store</label>
+      </fieldset>
+      <fieldset>
+        <label for="date">8.Preferred delivery date </label>
+        <input type="date" id="date" name="date" required>
+      </fieldset>
+      <fieldset>
+        <label for="qq">9.Quantity</label>
+        <input type="number" id="qq" name="quantity" min="1" max="8" step="1" value="1" required>
+      </fieldset>
+      <fieldset>
+        <legend>10.Notes(optional)</legend>
+        <textarea name="notes" rows="2" maxlength="100"
+          placeholder="A name or letter on the piece,a special request..."></textarea>
+      </fieldset>
+      <button type="submit" class="btn">ORDER IT</button>
+    </form>
+    <section id="size-guide">
+      <h2>Size Guide</h2>
+      <table>
+      <caption>Common sizes(cm)</caption>
+      <thead>
+        <tr>
+       <th>Item</th>
+       <th>Size</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Bracelete</td>
+          <td>14-20</td>
+        </tr>
+        <tr>
+          <td>Anklet</td>
+          <td>20-26</td>
+        </tr>
+        <tr>
+          <td>Necklace</td>
+          <td>35-60</td>
+        </tr>
+        <tr>
+          <td>Ring</td>
+          <td>5-7</td>
+        </tr>
+      </tbody>
+      </table>
+      <p><a href="#size-input">Back to the order</a></p>
+    </section>
+  </main>
+  <footer>
+  <p>&copy;2026 LAMSA. All rights reserved.</p>
+</footer>
+</body>
+
+
+</html>

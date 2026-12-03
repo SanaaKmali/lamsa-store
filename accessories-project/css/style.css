@@ -1,0 +1,317 @@
+:root {
+    --backgroud: #f8efe8;
+    --text: #2c100f;
+    --primary: #841e5b;
+    --soft: #d98fa3;
+    --gold: #c9a24d;
+    --white: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+} 
+
+body {
+    margin: 0; 
+    padding: 20px 30px;
+    font-family: Georgia, 'Times New Roman', serif;
+    background: var(--backgroud);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+h1,
+h2,
+h3 {
+    color: var(--primary);
+}
+
+header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+    background: var(--backgroud);
+    border-bottom: 3px solid var(--gold);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--primary);
+    font-size: 1.8;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo-img {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border: 2px solid var(--primary);
+
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    white-space: nowrap;
+    font-size: 0.9rem;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+nav a[aria-current="page"] {
+    border-bottom: 2px solid var(--gold);
+}
+
+.btn,
+.sign,
+.login {
+    display: inline-block;
+    margin: 6px 4px;
+    padding: 10px 26px;
+    text-decoration: none;
+    background: var(--primary);
+    color: var(--white);
+    border-radius: 6px;
+}
+
+.btn:hover,
+.sign:hover,
+.login:hover {
+    background: var(--gold);
+}
+
+.welcome {
+    min-height: 100vh;
+    padding: 80px 40px;
+    background-color: #f8efe8;
+    background-image: url(../images/logo-faded.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+
+.welcome h1 {
+    font-size: 3.5rem;
+    color: var(--primary);
+}
+
+.welcome p {
+    font-size: 1.6rem;
+}
+
+.welcome .btn {
+    font-size: 1.5rem;
+    padding: 16px 44px;
+}
+
+.text {
+    flex: 1;
+}
+
+span {
+    color: #c9a24d;
+}
+
+
+.figs {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px 40px;
+    text-align: center;
+}
+
+.figs figure {
+    margin: 0;
+    padding: 6px;
+    background: var(--primary);
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+}
+
+.fig figure img {
+    height: 220px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+figcaption {
+    padding-top: 8px;
+    font-size: 0.95rem;
+    color: #f8efe8;
+}
+
+footer {
+    margin: 0;
+    padding: 7px;
+    background: var(--primary);
+    color: var(--backgroud);
+    text-align: center;
+
+}
+
+.page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #f8efe8;
+    background-image: url(../images/logo-faded.jpg);
+    background-repeat: no-repeat;
+    background-position: 70% 10%;
+    background-size: contain;
+    background-size: 90%;
+    background-attachment: fixed;
+}
+
+.page main {
+    max-width: 520px;
+    padding: 30px;
+   
+}
+
+.page h1 {
+    font-size: 1.6rem;
+    text-align: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+label {
+    font-size: bold;
+    color: var(--primary);
+}
+
+.thanks main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.thanks main h1 {
+    font-size: 2.2rem;
+}
+
+.thanks main p {
+    font-size: 1.2rem;
+}
+
+.thanks main .btn {
+    font-size: 1.1rem;
+    padding: 12px 24px;
+}
+
+.bead,
+.thread {
+    display: block;
+    text-align: center;
+    border: 2px solid var(--soft);
+    border-radius: 10px;
+    padding: 8px;
+    background: var(--white);
+    font-weight: normal;
+    font-size: 0.9rem;
+    width: 200px;
+
+}
+
+.bead img,
+.thread img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+fieldset {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    align-items: flex-start;
+}
+
+#size-input {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+
+}
+
+table {
+    margin: 20px 0;
+    min-width: 300px;
+}
+
+th,
+td {
+    border: 1px solid var(--soft);
+    padding: 10px 20px;
+    text-align: center;
+}
+
+th {
+    background: var(--primary);
+    color: var(--white);
+}
+
+.about {
+    max-width: 420px;
+    margin: 20px 50px;
+}
+
+.about img {
+    width: 300%;
+    height: 300px;
+    border-radius: 10px;
+}
+
+.about figcaption {
+    color: var(--primary);
+    margin: 8px 75px;
+    font-weight: bold;
+}
+
+.aboutt {
+    background-color: #f8efe8;
+    background-image: url(../images/logo-faded.jpg);
+    background-repeat: no-repeat;
+    background-position: 70% 10%;
+    background-size: contain;
+    /* background-size: 90%; */
+    background-attachment: fixed;
+}
